@@ -50,4 +50,5 @@ This project was built with the assistance of an AI agent, following specific Cu
 If you have any feedback, suggestions, or just want to share a meme, feel free to reach out!
 
 -   LinkedIn: [https://www.linkedin.com/in/nisrine-amimi-69a20aa1/]
+-   Medium : [https://medium.com/@nisrine.amimi]
 
