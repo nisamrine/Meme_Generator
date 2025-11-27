@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 
+    Meme Generator
+    A simple, fun webpage to display random memes.
+    Built with HTML, CSS, and Vanilla JS.
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meme Generator</title>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header>
+            <h1>Meme Generator</h1>
+            <p>Your daily dose of internet humor</p>
+        </header>
+        
+        <!-- Main Content Area -->
+        <main>
+            <!-- Meme Display Container -->
+            <div class="meme-display" id="meme-display">
+                <div class="placeholder-text">
+                    Click the button for a surprise!
+                </div>
+                <!-- Image element, initially hidden -->
+                <img id="meme-image" src="" alt="Random Meme" style="display: none;">
+            </div>
+
+            <!-- Interaction Button -->
+            <button id="generate-btn" class="fun-btn">
+                Show me a meme!
+            </button>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>Made with code and fun</p>
+        </footer>
+    </div>
+    
+    <!-- Application Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
